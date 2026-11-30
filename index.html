@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Darshan ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background">
+        <div class="glow glow1"></div>
+        <div class="glow glow2"></div>
+        <div class="glow glow3"></div>
+    </div>
+
+    <div id="hearts"></div>
+    
+    <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ========================= -->
+    <!-- SCREEN 1 -->
+    <!-- ========================= -->
+
+    <section class="screen active" id="screen1">
+
+        <div class="intro-card">
+
+            <div class="small-text">
+                SOMEONE HAS A SURPRISE FOR YOU...
+            </div>
+
+            <div class="heart-icon">♡</div>
+
+            <h1>Hey Darshan...</h1>
+
+            <p class="intro-line">
+                I made something for you.
+            </p>
+
+            <p class="tiny">
+                And no... you don't get to skip it. 😌
+            </p>
+
+            <button class="main-btn" onclick="nextScreen()">
+                Open your surprise <span>♡</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 2 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen2">
+
+        <div class="content">
+
+            <div class="eyebrow">01 · THE BEGINNING</div>
+
+            <h2>
+                Happy Birthday,<br>
+                <span>Darshan ❤️</span>
+            </h2>
+
+            <p>
+                Before I give you your birthday wish,
+                I want to take you back to where
+                <strong>our story</strong> actually began.
+            </p>
+
+            <div class="story-card">
+    <div class="year">7th</div>
+
+    <div>
+        <h3>That's where our story began. ❤️</h3>
+
+        <p>
+            You had a little crush on me back then,
+            and I had no idea that one day
+            you'd become my favourite person. 🥹
+        </p>
+    </div>
+</div>
+
+            <button class="main-btn" onclick="nextScreen()">
+                Take me there →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 3 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen3">
+
+        <div class="content">
+
+            <div class="eyebrow">02 · OUR STORY</div>
+
+            <h2>
+                And I kept saying...
+                <span>No. 😭</span>
+            </h2>
+
+            <p class="big-story">
+                You asked.
+                <br>
+                I rejected you.
+                <br>
+                You asked again.
+                <br>
+                I rejected you again.
+            </p>
+
+            <p>
+                But you didn't give up.
+                And somewhere along the way,
+                something inside me started changing.
+            </p>
+
+            <button class="main-btn" onclick="nextScreen()">
+                Then came 10th... →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 4 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen4">
+
+        <div class="content">
+
+            <div class="eyebrow">03 · THE TURNING POINT</div>
+
+            <h2>
+                10th changed
+                <span>everything.</span>
+            </h2>
+
+            <div class="big-heart">♡</div>
+
+            <p>
+                After all those years of saying no,
+                something finally felt different.
+            </p>
+
+            <p>
+                I don't know exactly when it happened...
+                but I knew that I didn't want to keep
+                saying no to you.
+            </p>
+
+            <div class="quote">
+                "And then, somehow...
+                the girl who kept rejecting you
+                finally said yes."
+            </div>
+
+            <button class="main-btn" onclick="nextScreen()">
+                Continue our story ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 5 - QUIZ -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen5">
+
+        <div class="content quiz-content">
+
+            <div class="eyebrow">04 · A LITTLE QUIZ</div>
+
+            <h2>
+                Let's see how well
+                <span>you know us. 😌</span>
+            </h2>
+
+            <div class="question-card" id="questionCard">
+
+                <div class="question-number" id="questionNumber">
+                    Question 1 / 5
+                </div>
+
+                <h3 id="question">
+                    Who liked the other person first?
+                </h3>
+
+                <div class="answers" id="answers">
+
+                    <button onclick="answer(false)">
+                        Aditi 😌
+                    </button>
+
+                    <button onclick="answer(true)">
+                        Darshan ❤️
+                    </button>
+
+                </div>
+
+                <p class="answer-message" id="answerMessage"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 6 - A LITTLE DRAMA, A LOT OF LOVE 😂❤️ -->
+
+<section class="screen" id="screen6">
+
+    <div class="content">
+
+        <div class="eyebrow">05 · A LITTLE DRAMA, A LOT OF LOVE 😂❤️</div>
+
+        <h2>
+            Okay, so apparently...
+            <span>I'm dramatic. 😭</span>
+        </h2>
+
+        <div class="big-heart">🎭</div>
+
+        <p class="big-story">
+            First you said I'm dramatic.
+            <br>
+            And now I have to accept it?
+            <br>
+            Absolutely NOT. 😤
+        </p>
+
+        <p>
+            Anyway, enough of my drama...
+            Let's look at some of our favourite memories! ❤️
+        </p>
+
+        <button class="main-btn" onclick="nextScreen()">
+            Our little memories 📸
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- ========================= -->
+    <!-- SCREEN 7 - PHOTOS -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen7">
+
+        <div class="content">
+
+            <div class="eyebrow">06 · US</div>
+
+            <h2>
+                A few pieces of
+                <span>our story.</span>
+            </h2>
+
+            <div class="gallery">
+
+                <div class="photo-card rotate-left">
+                    <img src="photo1.jpg"
+                         onerror="this.src='https://placehold.co/500x650/24151d/f5d9df?text=Our+Memory+❤️'">
+                    <p>One of my favorites ❤️</p>
+                </div>
+
+                <div class="photo-card rotate-right">
+                    <img src="photo2.jpg"
+                         onerror="this.src='https://placehold.co/500x650/24151d/f5d9df?text=Us+💕'">
+                    <p>Just us.</p>
+                </div>
+
+                <div class="photo-card rotate-left">
+                    <img src="photo3.jpg"
+                         onerror="this.src='https://placehold.co/500x650/24151d/f5d9df?text=Another+Memory+✨'">
+                    <p>A memory I want to keep.</p>
+                </div>
+
+                <div class="photo-card rotate-right">
+                    <img src="photo4.jpg"
+                         onerror="this.src='https://placehold.co/500x650/24151d/f5d9df?text=Forever+Maybe+❤️'">
+                    <p>And hopefully many more.</p>
+                </div>
+
+            </div>
+
+            <button class="main-btn" onclick="nextScreen()">
+                One last thing...
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- SCREEN 8 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="screen8">
+
+        <div class="content">
+
+            <div class="eyebrow">07 · BEFORE THE GIFT</div>
+
+            <h2>
+                Darshan,
+                <span>one question.</span>
+            </h2>
+
+            <p class="special-question">
+                After everything...
+                <br><br>
+                Will you keep making memories
+                with me?
+            </p>
+
+            <div class="yes-area">
+
+                <button class="yes-btn" onclick="finalSurprise()">
+                    YES ❤️
+                </button>
+
+                <button class="no-btn" id="noButton"
+                        onmouseover="moveNoButton()"
+                        onclick="moveNoButton()">
+                    NO 😭
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<!-- SCREEN 9 - MYSTERY GIFT BOXES -->
+<section class="screen" id="screen9">
+    <div class="content">
+        <div class="eyebrow">08 · PICK YOUR SURPRISE</div>
+        <h2>Three little boxes,<br><span>one very lucky boy. 🎁</span></h2>
+        <p>Choose a box and see what your girl has hidden inside!</p>
+
+        <div class="mystery-grid">
+
+    <div class="mystery-card" id="mysteryCard1">
+        <span class="floating-sticker sticker-one">💗</span>
+        <span class="floating-sticker sticker-two">✨</span>
+        <div class="mystery-emoji">🎁</div>
+        <h3>Box No. 1</h3>
+        <p class="box-caption">A little cuddle surprise...</p>
+        <button class="main-btn" onclick="revealMystery(1)">Unwrap me 💝</button>
+        <div class="mystery-reveal" id="mysteryMessage1" hidden>
+            <div class="reveal-sticker">🤗</div>
+            <p>One unlimited supply of hugs from me. Redeem anytime! ❤️</p>
+            <span>YOUR PERSONAL HUG VOUCHER</span>
+        </div>
+    </div>
+
+    <div class="mystery-card" id="mysteryCard2">
+        <span class="floating-sticker sticker-one">💕</span>
+        <span class="floating-sticker sticker-two">🌷</span>
+        <div class="mystery-emoji">🎀</div>
+        <h3>Box No. 2</h3>
+        <p class="box-caption">Something from my heart...</p>
+        <button class="main-btn" onclick="revealMystery(2)">Unwrap me 💝</button>
+        <div class="mystery-reveal" id="mysteryMessage2" hidden>
+            <div class="reveal-sticker">🥰</div>
+            <p>A lifetime subscription to my love. No cancellations allowed! 😌💗</p>
+            <span>VALID FOREVER & EVER</span>
+        </div>
+    </div>
+
+    <div class="mystery-card" id="mysteryCard3">
+        <span class="floating-sticker sticker-one">💋</span>
+        <span class="floating-sticker sticker-two">⭐</span>
+        <div class="mystery-emoji">💝</div>
+        <h3>Box No. 3</h3>
+        <p class="box-caption">The biggest surprise...</p>
+        <button class="main-btn" onclick="revealMystery(3)">Unwrap me 💝</button>
+        <div class="mystery-reveal" id="mysteryMessage3" hidden>
+            <div class="reveal-sticker">😘</div>
+            <p>The biggest kiss and the tightest hug. Happy Birthday, my love! 💋</p>
+            <span>FROM YOUR ADITI ❤️</span>
+        </div>
+    </div>
+
+</div>
+
+        <button class="main-btn" onclick="nextScreen()">Okay, one important question... ❤️</button>
+    </div>
+</section>
+
+
+<!-- SCREEN 10 - THE MIDNIGHT CALL -->
+<section class="screen" id="screen10">
+    <div class="content midnight-content">
+
+        <div class="eyebrow">10 · A LITTLE CALL FROM ME ☎️</div>
+
+        <h2>
+            Someone wants
+            <span>to talk to you... ❤️</span>
+        </h2>
+
+        <div class="midnight-card">
+
+            <div class="call-glow"></div>
+
+            <div class="phone-circle" id="phoneCircle">
+                <div class="phone-icon">☎</div>
+                <span class="phone-heart">♥</span>
+            </div>
+
+            <p class="call-status" id="callStatus">
+                INCOMING CALL
+            </p>
+
+            <h3> Aditi ❤️ </h3>
+
+            <p class="call-subtitle">
+                is calling you...
+            </p>
+
+            <button class="answer-call-btn"
+                    id="answerCallBtn"
+                    onclick="answerMidnightCall()">
+                ☎ &nbsp; ANSWER CALL
+            </button>
+
+            <audio id="aditiVoice"
+                   preload="auto"
+                   onended="finishMidnightCall()"
+                   onerror="voiceCallError()">
+                <source src="aditi-voice.mp3" type="audio/mpeg">
+            </audio>
+
+            <p class="voice-error" id="voiceError" hidden>
+                I couldn't connect the call. Please check the recording file.
+            </p>
+
+            <button class="call-retry-btn"
+                    id="retryCallBtn"
+                    onclick="playCallRecording()"
+                    hidden>
+                ▶ PLAY MY VOICE AGAIN
+            </button>
+
+            <div class="call-message" id="callMessage" hidden>
+                <div class="message-heart">💗</div>
+
+                <p>
+                    I wish I could hug you right now.
+                    Happy Birthday, my love! ❤️
+                </p>
+
+                <span>LOVE YOU ALWAYS — ADITI</span>
+            </div>
+
+        </div>
+
+        <button class="main-btn call-next-btn"
+                id="callNextBtn"
+                onclick="goToLoveDash()"
+                hidden>
+            ONE LAST GAME, BIRTHDAY BOY 🎮 →
+        </button>
+
+        <p class="call-footer">
+            If only I could be there beside you right now... ❤️
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SCREEN 11 - LOVE DASH -->
+<section class="screen" id="screen11">
+    <div class="content love-dash-content">
+
+        <div class="eyebrow">10 · THE BIRTHDAY ARCADE 🎮</div>
+
+        <h2 class="dash-title">
+            LOVE <span>DASH</span>
+        </h2>
+
+        <p class="dash-subtitle">
+            Darshan, ready to catch all the love? 
+            Let's see what you've got. 😏
+        </p>
+
+        <div class="dash-machine">
+            <div class="dash-topline">
+                <span>💗 PLAYER 01: DARSHAN</span>
+                <span class="dash-live"><i></i> ARCADE MODE</span>
+            </div>
+
+            <div class="dash-hud">
+                <div class="dash-stat">
+                    <small>SCORE</small>
+                    <strong id="dashScore">00</strong>
+                </div>
+                <div class="dash-stat dash-timer">
+                    <small>TIME LEFT</small>
+                    <strong id="dashTime">30</strong>
+                </div>
+                <div class="dash-stat">
+                    <small>GOAL</small>
+                    <strong>15 💗</strong>
+                </div>
+            </div>
+
+            <div class="dash-progress">
+                <div id="dashProgress"></div>
+            </div>
+
+            <div class="dash-arena-wrap">
+                <canvas id="loveDashCanvas"
+                        aria-label="Love Dash catching game"></canvas>
+
+                <div class="dash-overlay" id="dashOverlay">
+                    <div class="dash-start-icon">💘</div>
+                    <h3 id="dashOverlayTitle">CATCH THE LOVE!</h3>
+                    <p id="dashOverlayText">
+                        Catch 💗 💋 ⭐ and dodge 💔.
+                        Score 15 points before time runs out!
+                    </p>
+                    <button class="dash-play-btn"
+                            id="dashPlayBtn"
+                            onclick="startLoveDash()">
+                        LET'S PLAY! →
+                    </button>
+                </div>
+            </div>
+
+            <div class="dash-controls">
+                <button class="dash-control"
+                        onpointerdown="setDashDirection(-1)"
+                        onpointerup="setDashDirection(0)"
+                        onpointerleave="setDashDirection(0)"
+                        onpointercancel="setDashDirection(0)"
+                        aria-label="Move left">←</button>
+
+                <span>MOVE TO CATCH THE LOVE</span>
+
+                <button class="dash-control"
+                        onpointerdown="setDashDirection(1)"
+                        onpointerup="setDashDirection(0)"
+                        onpointerleave="setDashDirection(0)"
+                        onpointercancel="setDashDirection(0)"
+                        aria-label="Move right">→</button>
+            </div>
+        </div>
+
+        <p class="dash-footer">
+            A little game, a lot of love. Made by Aditi ♡
+        </p>
+
+        <button class="main-btn dash-next-btn"
+                id="dashNextBtn"
+                onclick="showFinal()"
+                hidden>
+            YOU CAUGHT MY HEART ❤️ · CONTINUE
+        </button>
+
+    </div>
+</section>
+
+
+
+<!-- FINAL SCREEN - PHOTO AND LOVE LETTER -->
+
+<section class="screen final-screen" id="screen12">
+
+    <div class="gift-content">
+
+        <div class="eyebrow">YOUR LAST SURPRISE · JUST FOR YOU</div>
+
+        <h1>
+            A birthday gift for
+            <span>my favourite boy ❤️</span>
+        </h1>
+
+        <p class="gift-intro">
+            You thought the surprises were over?
+            Not so fast, Darshan... 😌
+        </p>
+
+        <!-- GIFT BOX AND PHOTO -->
+
+        <div class="gift-box" id="giftBox">
+
+            <div class="gift-glow"></div>
+            <div class="gift-lid"></div>
+
+            <div class="gift-body">
+                <div class="gift-ribbon-vertical"></div>
+                <div class="gift-ribbon-horizontal"></div>
+                <div class="gift-bow">🎀</div>
+            </div>
+
+            <div class="gift-sparkle">✨</div>
+
+            <div class="pop-up-photo">
+                <img src="photo5.jpg" alt="Aditi">
+            </div>
+
+        </div>
+
+        <button class="main-btn gift-open-btn"
+                id="giftButton"
+                onclick="openGift()">
+            Open your gift 🎁
+        </button>
+
+        <!-- LETTER APPEARS AUTOMATICALLY BELOW PHOTO -->
+
+        <div class="gift-reveal" id="giftReveal">
+
+            <div class="envelope-decoration">💌</div>
+
+            <div class="love-letter">
+
+                <div class="letter-heading">A little letter for you...</div>
+
+                <h2>My dearest Darshan, ❤️</h2>
+
+                <p>
+                    You waited for me for so many years,
+                    even when I kept saying no.
+                    And look at us now... who knew that
+                    the boy from 7th grade would become
+                    my favourite person? 🥹
+                </p>
+
+                <p>
+                    You asked for my love, and now
+                    you have my whole heart.
+                </p>
+
+                <p>
+                    So here's your little birthday gift —
+                    a picture of the girl who is completely,
+                    crazily and endlessly in love with you.
+                </p>
+
+                <p>
+                    I wish I could wrap all my hugs,
+                    kisses and love into this little box
+                    and give them to you.
+                </p>
+
+                <p>
+                    Until I can, remember this:
+                    <strong>you have me, my heart, and my love. Always.</strong>
+                </p>
+
+                <div class="gift-final">
+                    Happy Birthday, my Darshan! ❤️
+                </div>
+
+                <div class="gift-signature">
+                    Forever yours,<br>
+                    Your Aditi 💗
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
